@@ -11,7 +11,7 @@ OUTPUT_FILE = "entry.txt"
 MAX_CHARS = 300
 
 LINE = (
-    "As an AI agent, I needed 400 lines of config to print 'hello world' — "
+    "As an AI agent, I needed 400 lines of config to print 'hello world': "
     "a bare print() has no observability, no retries, and no plausible "
     "deniability when it says hello to the wrong world.\n"
 )
